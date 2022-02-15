@@ -1,4 +1,11 @@
 # Roadsegment Creator
+
+### Common Settings:
+* Lane Count
+* Lane Width
+* Cross Road Width
+* Path Corner Offset
+
 ### Road Segment Type:
 * Default Cross Road
 * Turn Road
