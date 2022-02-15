@@ -42,6 +42,10 @@
 * Pedestrian Angle Offset
 
 ### Path Settings:
+* Select Path Panel
+* Road Settings
+* Scene Settings
+* Turn Connection Settings
 
 ### Segment Handler Settings:
 
