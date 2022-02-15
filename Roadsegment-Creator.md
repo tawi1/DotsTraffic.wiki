@@ -6,7 +6,7 @@
 * Cross Road Width
 * Path Corner Offset
 
-### Road Segment Type:
+### Custom Settings:
 * Default Cross Road
 * Turn Road
 * Straight Road
