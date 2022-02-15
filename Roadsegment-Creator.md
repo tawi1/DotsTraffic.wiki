@@ -18,3 +18,15 @@
 * Custom Straight Road
 * Custom Segment
 
+### Pedestrian Node Settings:
+* Add Pedestrian Node
+* Unique Cross Walk Offset
+* Cross Walk Offset
+* Pedestrian Route Width
+* Transition Straight Road
+* Transition Cross Road To One Way Road
+* Custom Cross Walk
+* Has Cross Walk
+* Pedestrian Corner Connection Type
+* Loop Pedestrian Connection
+
