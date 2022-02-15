@@ -48,7 +48,20 @@
 * Turn Connection Settings
 
 ### Segment Handler Settings:
+* Show Segment Position Handle
+* Snap Segment Position
+* Even Size Snapping
+* Snap Type
+* Snap Layer Mask
 
 ### Other Settings:
+* Save Prefab Path
 
+### Buttons
+* Rotate (-90°, +90°)
+* Recreate
+* Clear
+* Save To Prefab
 
+### Hot Keys
+* Rotate
