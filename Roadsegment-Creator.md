@@ -30,3 +30,12 @@
 * Pedestrian Corner Connection Type
 * Loop Pedestrian Connection
 
+### Light Settings:
+
+### Path Settings:
+
+### Segment Handler Settings:
+
+### Other Settings:
+
+
