@@ -31,6 +31,15 @@
 * Loop Pedestrian Connection
 
 ### Light Settings:
+* Show Semaphore Indexes
+* Add Traffic Light
+* Selected Light Prefab Type
+* Light Location
+* Traffic Light Offset
+* Light AngleOffset Settings
+* Add Pedestrian Light
+* Pedestrian Light Offset
+* Pedestrian Angle Offset
 
 ### Path Settings:
 
