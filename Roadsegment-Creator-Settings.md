@@ -72,8 +72,44 @@ Number of sub-lanes of the segment
 Offset from the center of segment to the sub-node
 
 * Transition Straight Road
+
+> * Sub-Lane Count
+
+Number of sub-lanes of the segment
+
+> * Node 1 Offset
+
+X axis offset of node 1
+
+> * Node 2 Offset
+
+X axis offset of node 2
+
+> * Traffic Node Height 1
+
+Z Axis offset of node 1
+
+> * Traffic Node Height 2
+
+Z Axis offset of node 2
+
 * Transition Cross Road To One Way Road
+
+> * Sub-Lane Count
+
+Number of sub-lanes of the segment
+
+> * SubTrafficNode Distance From Center
+
+Offset from the center of segment to the sub-node
+
+> * Is Enter Of Oneway
+
+Oneway direction of sub-node
+
 * One Way Straight
+
+
 * One Turn Road
 * Custom Straight Road
 * Custom Segment
