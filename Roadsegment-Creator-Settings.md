@@ -109,8 +109,48 @@ Oneway direction of sub-node
 
 * One Way Straight
 
+> * Node 1 Offset
+
+X axis offset of node 1
+
+> * Node 2 Offset
+
+X axis offset of node 2
+
+> * Traffic Node Height 1
+
+Z Axis offset of node 1
+
+> * Traffic Node Height 2
+
+Z Axis offset of node 2
+
+> * Should Revert Direction
+
+Reverse one-way traffic direction
 
 * One Turn Road
+
+> * Node 1 Offset
+
+X axis offset of node 1
+
+> * Node 2 Offset
+
+X axis offset of node 2
+
+> * Additional Local Angle 1
+
+X axis offset of node 1
+
+> * Additional Local Angle 2
+
+Angle offset of node 2
+
+> * Should Revert Direction
+
+Reverse one-way traffic direction
+
 * Custom Straight Road
 * Custom Segment
 
