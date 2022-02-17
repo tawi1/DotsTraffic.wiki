@@ -154,14 +154,28 @@ Reverse one-way traffic direction
 * Custom Straight Road
 
 > * Oneway
+
+Enable oneway for all lanes of segment
+
 > * Lock Y Axis Move
+
+Lock Y axis move handle of nodes
+
 > * Show Y Position
+
+Show Y position of nodes
 
 * Custom Segment
 
 > * Custom Settings
 > * Lock Y Axis Move
+
+Lock Y axis move handle of nodes
+
 > * Show Y Position
+
+Show Y position of nodes
+
 > * Parking Builder Mode
 
 ### Pedestrian Node Settings:
