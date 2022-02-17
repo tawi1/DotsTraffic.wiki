@@ -152,7 +152,17 @@ Angle offset of node 2
 Reverse one-way traffic direction
 
 * Custom Straight Road
+
+> * Oneway
+> * Lock Y Axis Move
+> * Show Y Position
+
 * Custom Segment
+
+> * Custom Settings
+> * Lock Y Axis Move
+> * Show Y Position
+> * Parking Builder Mode
 
 ### Pedestrian Node Settings:
 * Add Pedestrian Node
